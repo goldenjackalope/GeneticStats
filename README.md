@@ -17,10 +17,6 @@ GeneticStats is a desktop application for population genetics data analysis.
 ## Requirements
 - Python 3.10+ (if running from source)
 
-## Installation (source)
-pip install -r requirements.txt
-python main.py
-
 ## Download
 Precompiled Windows executable is avaible in the Releases section.
 
