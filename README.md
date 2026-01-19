@@ -21,5 +21,5 @@ GeneticStats is a desktop application for population genetics data analysis.
 Precompiled Windows executable is avaible in the Releases section.
 
 ## Author
-Piotr Szewczyk
+Piotr Szewczyk \
 Engineering thesis project
